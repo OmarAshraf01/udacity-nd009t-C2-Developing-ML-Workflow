@@ -8,7 +8,7 @@ The exercise files for the second course in Udacity's machine learning nanodegre
 - `lesson3/` - Lambda functions, invoking them, and building a workflow with Step Functions
 - `lesson4/` - the monitoring lesson, starter and solution notebooks
 - `project/` - the project folder
-- `starter.ipynb` - the course starter notebook at the root
+- `project/starter.ipynb` - the course starter notebook for the project
 
 Most exercise notebooks come with a solution notebook next to them.
 
